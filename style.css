@@ -1,0 +1,601 @@
+:root {
+    --primary-red: #D32F2F;
+    --dark-red: #B71C1C;
+    --light-red: #FFEBEE;
+    --pure-white: #FFFFFF;
+    --off-white: #FAFAFA;
+    --text-dark: #1E1E1E;
+    --text-muted: #666666;
+    --border-color: #EEEEEE;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--off-white);
+    color: var(--text-dark);
+    font-family: 'Cairo', sans-serif;
+    line-height: 1.6;
+    padding-bottom: 100px;
+}
+
+/* شريط علوي */
+.top-bar {
+    background-color: var(--primary-red);
+    color: var(--pure-white);
+    text-align: center;
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ترويسة الموقع */
+header {
+    background-color: var(--pure-white);
+    padding: 35px 20px;
+    text-align: center;
+    border-bottom: 4px solid var(--primary-red);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    margin-bottom: 35px;
+}
+
+.brand-subtitle {
+    display: inline-block;
+    background-color: var(--light-red);
+    color: var(--primary-red);
+    padding: 4px 16px;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+
+.brand-title {
+    font-size: 3.3rem;
+    font-weight: 900;
+    color: var(--primary-red);
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+.brand-tagline {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* شبكة الأقسام */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.menu-card {
+    background-color: var(--pure-white);
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.04);
+    border: 1px solid var(--border-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(211, 47, 47, 0.1);
+    border-color: rgba(211, 47, 47, 0.3);
+}
+
+.category-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid var(--light-red);
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+}
+
+.category-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--text-dark);
+}
+
+.category-num {
+    background-color: var(--primary-red);
+    color: var(--pure-white);
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    font-size: 0.85rem;
+    padding: 4px 10px;
+    border-radius: 8px;
+}
+
+/* قائمة الأصناف */
+.item-list {
+    list-style: none;
+    direction: ltr;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 6px;
+    border-bottom: 1px dashed #E0E0E0;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+    gap: 10px;
+}
+
+.menu-item:last-child {
+    border-bottom: none;
+}
+
+.menu-item:hover {
+    background-color: var(--light-red);
+}
+
+.item-name {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    flex: 1;
+}
+
+.item-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.item-price {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    font-size: 1rem;
+    color: var(--primary-red);
+    background-color: var(--off-white);
+    padding: 3px 10px;
+    border-radius: 6px;
+    border: 1px solid #ECECEC;
+}
+
+.add-btn {
+    background-color: var(--primary-red);
+    color: var(--pure-white);
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    font-size: 1.2rem;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.add-btn:hover {
+    background-color: var(--dark-red);
+    transform: scale(1.1);
+}
+
+.add-btn:active {
+    transform: scale(0.95);
+}
+
+/* القسم المميز: ساندة يوسف */
+.special-banner {
+    background: linear-gradient(135deg, var(--primary-red), var(--dark-red));
+    color: var(--pure-white);
+    border-radius: 22px;
+    padding: 30px 35px;
+    margin-bottom: 40px;
+    box-shadow: 0 15px 35px rgba(211, 47, 47, 0.25);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    direction: ltr;
+}
+
+.special-info {
+    flex: 1 1 220px;
+}
+
+.new-badge {
+    display: inline-block;
+    background-color: var(--pure-white);
+    color: var(--primary-red);
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    font-size: 0.75rem;
+    padding: 4px 12px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.special-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.1rem;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.special-items {
+    flex: 2 1 480px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 12px;
+}
+
+.special-box {
+    background-color: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 14px;
+    padding: 14px 10px;
+    text-align: center;
+    transition: all 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.special-box:hover {
+    transform: translateY(-4px);
+    background-color: var(--pure-white);
+    color: var(--primary-red);
+}
+
+.special-box-name {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.special-box-price {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin: 4px 0 8px;
+}
+
+.special-add-btn {
+    background-color: var(--pure-white);
+    color: var(--primary-red);
+    border: none;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.special-box:hover .special-add-btn {
+    background-color: var(--primary-red);
+    color: var(--pure-white);
+}
+
+/* الفوتر */
+footer {
+    background-color: var(--pure-white);
+    border-radius: 20px;
+    padding: 25px 35px;
+    border: 2px solid var(--light-red);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.03);
+}
+
+.delivery-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.delivery-label {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    font-weight: 800;
+}
+
+.delivery-number {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.1rem;
+    font-weight: 800;
+    color: var(--primary-red);
+    text-decoration: none;
+    direction: ltr;
+}
+
+.quality-note {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    letter-spacing: 1.5px;
+}
+
+/* زر السلة العائم */
+.floating-cart-btn {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--primary-red);
+    color: var(--pure-white);
+    border: 3px solid var(--pure-white);
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(211, 47, 47, 0.45);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    z-index: 900;
+    transition: all 0.3s ease;
+}
+
+.floating-cart-btn:hover {
+    background-color: var(--dark-red);
+    transform: translateX(-50%) scale(1.04);
+}
+
+.cart-badge {
+    background-color: var(--pure-white);
+    color: var(--primary-red);
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    font-size: 0.95rem;
+}
+
+/* نافذة السلة الجانبية */
+.cart-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.cart-overlay.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.cart-drawer {
+    position: fixed;
+    top: 0;
+    left: -420px;
+    width: 100%;
+    max-width: 400px;
+    height: 100vh;
+    background-color: var(--pure-white);
+    z-index: 1001;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 5px 0 30px rgba(0, 0, 0, 0.15);
+    transition: left 0.35s ease;
+}
+
+.cart-drawer.open {
+    left: 0;
+}
+
+.cart-header {
+    background-color: var(--primary-red);
+    color: var(--pure-white);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cart-header h3 {
+    font-size: 1.3rem;
+    font-weight: 800;
+}
+
+.close-cart {
+    background: none;
+    border: none;
+    color: var(--pure-white);
+    font-size: 1.8rem;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.cart-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+.empty-cart-msg {
+    text-align: center;
+    color: var(--text-muted);
+    margin-top: 60px;
+    font-weight: 600;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-color);
+    gap: 10px;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-title {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+}
+
+.cart-item-sub {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    color: var(--primary-red);
+    font-weight: 700;
+}
+
+.qty-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--off-white);
+    padding: 4px 8px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.qty-btn {
+    background-color: var(--pure-white);
+    border: 1px solid #DDD;
+    color: var(--primary-red);
+    width: 26px;
+    height: 26px;
+    border-radius: 6px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.qty-btn:hover {
+    background-color: var(--primary-red);
+    color: var(--pure-white);
+}
+
+.qty-num {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    min-width: 18px;
+    text-align: center;
+}
+
+.cart-notes {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cart-notes input, .cart-notes textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #DDD;
+    border-radius: 10px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.cart-notes input:focus, .cart-notes textarea:focus {
+    border-color: var(--primary-red);
+}
+
+.cart-footer {
+    padding: 20px;
+    background-color: var(--off-white);
+    border-top: 2px solid var(--light-red);
+}
+
+.cart-total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.25rem;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.cart-total-price {
+    font-family: 'Poppins', sans-serif;
+    color: var(--primary-red);
+    font-size: 1.5rem;
+}
+
+.whatsapp-checkout-btn {
+    width: 100%;
+    background-color: var(--primary-red);
+    color: var(--pure-white);
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.whatsapp-checkout-btn:hover {
+    background-color: var(--dark-red);
+}
+
+/* إشعار الإضافة السريع */
+.toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: var(--text-dark);
+    color: var(--pure-white);
+    padding: 10px 20px;
+    border-radius: 10px;
+    border-right: 4px solid var(--primary-red);
+    font-size: 0.9rem;
+    font-weight: 600;
+    z-index: 1200;
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+    .brand-title { font-size: 2.5rem; }
+    footer { flex-direction: column; text-align: center; }
+    .floating-cart-btn { width: 90%; justify-content: space-between; }
+}

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من عند يوسف | قائمة الطعام والطلب المباشر</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+
+    <!-- ربط ملف CSS بملف HTML -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="toast" id="toast">تمت الإضافة إلى السلة!</div>
+
+    <div class="top-bar">
+        اختر أصنافك المفضلة وأرسل طلبك مباشرة عبر واتساب • توصيل سريع
+    </div>
+
+    <header>
+        <div class="container">
+            <span class="brand-subtitle">أهلاً بكم في مطعم</span>
+            <h1 class="brand-title">من عند يوسف</h1>
+            <p class="brand-tagline">BURGERS • SUBS • STEAKS • WRAPS</p>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <div class="menu-grid">
+            
+            <!-- 01 BURGERS -->
+            <section class="menu-card">
+                <div class="category-header">
+                    <h2 class="category-title">BURGERS</h2>
+                    <span class="category-num">01</span>
+                </div>
+                <ul class="item-list">
+                    <li class="menu-item">
+                        <span class="item-name">Mushroom Burger</span>
+                        <div class="item-actions">
+                            <span class="item-price">550,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Mushroom Burger', 550000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">American Burger</span>
+                        <div class="item-actions">
+                            <span class="item-price">500,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('American Burger', 500000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">Smash Single</span>
+                        <div class="item-actions">
+                            <span class="item-price">500,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Smash Single', 500000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">Smash Double</span>
+                        <div class="item-actions">
+                            <span class="item-price">650,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Smash Double', 650000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">Smash Triple</span>
+                        <div class="item-actions">
+                            <span class="item-price">800,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Smash Triple', 800000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">Chicken Breast Burger</span>
+                        <div class="item-actions">
+                            <span class="item-price">500,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Chicken Breast Burger', 500000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">Zinger</span>
+                        <div class="item-actions">
+                            <span class="item-price">500,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Zinger', 500000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">Mozzarella Zinger</span>
+                        <div class="item-actions">
+                            <span class="item-price">600,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Mozzarella Zinger', 600000)">+</button>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- 02 STEAK & SUBS + 03 FRIES -->
+            <div style="display: flex; flex-direction: column; gap: 25px;">
+                <section class="menu-card">
+                    <div class="category-header">
+                        <h2 class="category-title">STEAK & SUBS</h2>
+                        <span class="category-num">02</span>
+                    </div>
+                    <ul class="item-list">
+                        <li class="menu-item">
+                            <span class="item-name">Philadelphia</span>
+                            <div class="item-actions">
+                                <span class="item-price">550,000L.L</span>
+                                <button class="add-btn" onclick="addToCart('Philadelphia', 550000)">+</button>
+                            </div>
+                        </li>
+                        <li class="menu-item">
+                            <span class="item-name">Beef Steak</span>
+                            <div class="item-actions">
+                                <span class="item-price">550,000L.L</span>
+                                <button class="add-btn" onclick="addToCart('Beef Steak', 550000)">+</button>
+                            </div>
+                        </li>
+                        <li class="menu-item">
+                            <span class="item-name">Steak La Cream</span>
+                            <div class="item-actions">
+                                <span class="item-price">600,000L.L</span>
+                                <button class="add-btn" onclick="addToCart('Steak La Cream', 600000)">+</button>
+                            </div>
+                        </li>
+                        <li class="menu-item">
+                            <span class="item-name">Roast Beef</span>
+                            <div class="item-actions">
+                                <span class="item-price">450,000L.L</span>
+                                <button class="add-btn" onclick="addToCart('Roast Beef', 450000)">+</button>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="menu-card">
+                    <div class="category-header">
+                        <h2 class="category-title">FRIES</h2>
+                        <span class="category-num">03</span>
+                    </div>
+                    <ul class="item-list">
+                        <li class="menu-item">
+                            <span class="item-name">Chicken Loaded Fries</span>
+                            <div class="item-actions">
+                                <span class="item-price">700,000L.L</span>
+                                <button class="add-btn" onclick="addToCart('Chicken Loaded Fries', 700000)">+</button>
+                            </div>
+                        </li>
+                        <li class="menu-item">
+                            <span class="item-name">Small Box Fries</span>
+                            <div class="item-actions">
+                                <span class="item-price">250,000L.L</span>
+                                <button class="add-btn" onclick="addToCart('Small Box Fries', 250000)">+</button>
+                            </div>
+                        </li>
+                        <li class="menu-item">
+                            <span class="item-name">Large Plate Fries</span>
+                            <div class="item-actions">
+                                <span class="item-price">450,000L.L</span>
+                                <button class="add-btn" onclick="addToCart('Large Plate Fries', 450000)">+</button>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+
+            <!-- 04 CHICKEN & WRAPS -->
+            <section class="menu-card">
+                <div class="category-header">
+                    <h2 class="category-title">CHICKEN & WRAPS</h2>
+                    <span class="category-num">04</span>
+                </div>
+                <ul class="item-list">
+                    <li class="menu-item">
+                        <span class="item-name">Fajita</span>
+                        <div class="item-actions">
+                            <span class="item-price">450,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Fajita', 450000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">Chicken Sub</span>
+                        <div class="item-actions">
+                            <span class="item-price">450,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Chicken Sub', 450000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">BBQ Boneless</span>
+                        <div class="item-actions">
+                            <span class="item-price">450,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('BBQ Boneless', 450000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">Honey Mustard Boneless</span>
+                        <div class="item-actions">
+                            <span class="item-price">450,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Honey Mustard Boneless', 450000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">Chicken BBQ</span>
+                        <div class="item-actions">
+                            <span class="item-price">450,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Chicken BBQ', 450000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">Chicken Breast</span>
+                        <div class="item-actions">
+                            <span class="item-price">450,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Chicken Breast', 450000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">Chicken La Cream</span>
+                        <div class="item-actions">
+                            <span class="item-price">500,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Chicken La Cream', 500000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">Mexican</span>
+                        <div class="item-actions">
+                            <span class="item-price">450,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Mexican', 450000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">Chinese</span>
+                        <div class="item-actions">
+                            <span class="item-price">450,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Chinese', 450000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">Shrimp</span>
+                        <div class="item-actions">
+                            <span class="item-price">600,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Shrimp', 600000)">+</button>
+                        </div>
+                    </li>
+                    <li class="menu-item">
+                        <span class="item-name">Tawook</span>
+                        <div class="item-actions">
+                            <span class="item-price">450,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Tawook', 450000)">+</button>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+        </div>
+
+        <!-- Sandet Yousef -->
+        <section class="special-banner">
+            <div class="special-info">
+                <span class="new-badge">NEW ITEM</span>
+                <h2 class="special-title">Sandet<br>Yousef</h2>
+            </div>
+            <div class="special-items">
+                <div class="special-box">
+                    <div class="special-box-name">Makanek</div>
+                    <div class="special-box-price">200,000L.L</div>
+                    <button class="special-add-btn" onclick="addToCart('Sandet Yousef - Makanek', 200000)">+ Add</button>
+                </div>
+                <div class="special-box">
+                    <div class="special-box-name">Sojok</div>
+                    <div class="special-box-price">200,000L.L</div>
+                    <button class="special-add-btn" onclick="addToCart('Sandet Yousef - Sojok', 200000)">+ Add</button>
+                </div>
+                <div class="special-box">
+                    <div class="special-box-name">Tawook</div>
+                    <div class="special-box-price">200,000L.L</div>
+                    <button class="special-add-btn" onclick="addToCart('Sandet Yousef - Tawook', 200000)">+ Add</button>
+                </div>
+                <div class="special-box">
+                    <div class="special-box-name">Roasto</div>
+                    <div class="special-box-price">200,000L.L</div>
+                    <button class="special-add-btn" onclick="addToCart('Sandet Yousef - Roasto', 200000)">+ Add</button>
+                </div>
+                <div class="special-box">
+                    <div class="special-box-name">Sojok Mad</div>
+                    <div class="special-box-price">200,000L.L</div>
+                    <button class="special-add-btn" onclick="addToCart('Sandet Yousef - Sojok Mad', 200000)">+ Add</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- الفوتر -->
+        <footer>
+            <div class="delivery-info">
+                <span class="delivery-label">للطلب الهاتفي المباشر (FOR DELIVERY)</span>
+                <a href="tel:70116818" class="delivery-number">70 11 68 18</a>
+            </div>
+            <span class="quality-note">FRESH INGREDIENTS • GREAT TASTE</span>
+        </footer>
+
+    </main>
+
+    <!-- زر السلة العائم -->
+    <button class="floating-cart-btn" onclick="toggleCart()">
+        <span>🛒 سلة الطلبات (<span id="cart-count">0</span>)</span>
+        <span class="cart-badge" id="floating-total">0</span>
+    </button>
+
+    <!-- خلفية ونافذة السلة -->
+    <div class="cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+    <aside class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>🛒 سلة طلباتك</h3>
+            <button class="close-cart" onclick="toggleCart()">&times;</button>
+        </div>
+        
+        <div class="cart-body">
+            <div id="cart-items-container">
+                <p class="empty-cart-msg">السلة فارغة حالياً.. اختر وجبتك المفضلة من القائمة!</p>
+            </div>
+
+            <div class="cart-notes" id="cart-notes-section" style="display: none;">
+                <input type="text" id="customer-address" placeholder="العنوان للتوصيل (مثال: النبطية - حي البيدر)...">
+                <textarea id="order-notes" rows="2" placeholder="ملاحظات إضافية (مثال: بدون مخلل، زيادة صوص)..."></textarea>
+            </div>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>المجموع الكلي:</span>
+                <span class="cart-total-price" id="cart-total">0</span>
+            </div>
+            <button class="whatsapp-checkout-btn" onclick="sendOrderToWhatsApp()">
+                إرسال الطلب عبر واتساب 🚀
+            </button>
+        </div>
+    </aside>
+
+    <!-- ربط ملف JavaScript بملف HTML -->
+    <script src="script.js"></script>
+
+</body>
+</html>
