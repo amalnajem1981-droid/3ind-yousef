@@ -84,7 +84,7 @@ function sendOrderToWhatsApp() {
         return;
     }
 
-    const phoneNumber = '96179336466';
+    const phoneNumber = '96170116818';
     const address = document.getElementById('customer-address').value.trim();
     const notes = document.getElementById('order-notes').value.trim();
 
