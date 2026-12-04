@@ -59,6 +59,14 @@ header {
     font-size: 0.95rem;
     margin-bottom: 8px;
 }
+.brand-3end{
+    color: var(--text-dark);/*اسود*/
+    display: block;
+}
+.brand-yousef{
+    color: var(--primary-red);/*هحمر*/
+    display: block;
+}
 
 .brand-title {
     font-size: 3.3rem;
