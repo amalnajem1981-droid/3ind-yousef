@@ -15,14 +15,12 @@
 
     <div class="toast" id="toast">تمت الإضافة إلى السلة!</div>
 
-    <div class="top-bar">
-        اختر أصنافك المفضلة وأرسل طلبك مباشرة عبر واتساب • توصيل سريع
-    </div>
-
     <header>
         <div class="container">
             <span class="brand-subtitle">أهلاً بكم في مطعم</span>
-            <h1 class="brand-title"> عند يوسف</h1>
+            <h1 class="brand-title">
+                <span class="brand-3end">3end</span>
+                <span class="brand-yousef">يوسف</span></h1>
             <p class="brand-tagline">BURGERS • SUBS • STEAKS • WRAPS • DRINK </p>
         </div>
     </header>
@@ -143,42 +141,11 @@
                     </ul>
                 </section>
 
-                <section class="menu-card">
-                    <div class="category-header">
-                        <h2 class="category-title">FRIES</h2>
-                        <span class="category-num">03</span>
-                    </div>
-                    <ul class="item-list">
-                        <li class="menu-item">
-                            <span class="item-name">Chicken Loaded Fries</span>
-                            <div class="item-actions">
-                                <span class="item-price">700,000L.L</span>
-                                <button class="add-btn" onclick="addToCart('Chicken Loaded Fries', 700000)">+</button>
-                            </div>
-                        </li>
-                        <li class="menu-item">
-                            <span class="item-name">Small Box Fries</span>
-                            <div class="item-actions">
-                                <span class="item-price">250,000L.L</span>
-                                <button class="add-btn" onclick="addToCart('Small Box Fries', 250000)">+</button>
-                            </div>
-                        </li>
-                        <li class="menu-item">
-                            <span class="item-name">Large Plate Fries</span>
-                            <div class="item-actions">
-                                <span class="item-price">450,000L.L</span>
-                                <button class="add-btn" onclick="addToCart('Large Plate Fries', 450000)">+</button>
-                            </div>
-                        </li>
-                    </ul>
-                </section>
-            </div>
-
-            <!-- 04 CHICKEN & WRAPS -->
+            <!-- 03 CHICKEN & WRAPS -->
             <section class="menu-card">
                 <div class="category-header">
                     <h2 class="category-title">CHICKEN & WRAPS</h2>
-                    <span class="category-num">04</span>
+                    <span class="category-num">03</span>
                 </div>
                 <ul class="item-list">
                     <li class="menu-item">
@@ -193,13 +160,6 @@
                         <div class="item-actions">
                             <span class="item-price">450,000L.L</span>
                             <button class="add-btn" onclick="addToCart('Chicken Sub', 450000)">+</button>
-                        </div>
-                    </li>
-                    <li class="menu-item">
-                        <span class="item-name">Crispy</span>
-                        <div class="item-actions">
-                            <span class="item-price">450,000L.L</span>
-                            <button class="add-btn" onclick="addToCart('Crispy', 450000)">+</button>
                         </div>
                     </li>
                     <li class="menu-item">
@@ -267,47 +227,97 @@
                     </li>
                 </ul>
             </section>
+
             <section class="menu-card">
                 <div class="category-header">
-                    <h2 class="category-title">DRINK</h2>
-                    <span class="category-num">05</span>
+                    <h2 class="category-title">CRISPY CHICKEN</h2>
+                    <span class="category-num">04 </span>
                 </div>
                 <ul class="item-list">
                     <li class="menu-item">
-                        <span class="item-name">Pepsi</span>
+                        <span class="item-name">Crispy Chicken 3 pcs</span>
                         <div class="item-actions">
-                            <span class="item-price">100,000L.L</span>
-                            <button class="add-btn" onclick="addToCart('Pepsi', 100000)">+</button>
+                            <span class="item-price">700,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Crispy Chicken 3 pcs', 700000)">+</button>
                         </div>
                     </li>
                     <li class="menu-item">
-                        <span class="item-name">7up</span>
+                        <span class="item-name">Crispy Chicken 5 pcs</span>
                         <div class="item-actions">
-                            <span class="item-price">100,000L.L</span>
-                            <button class="add-btn" onclick="addToCart('7up', 100000)">+</button>
+                            <span class="item-price">900,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Crispy Chicken 5 pcs', 900000)">+</button>
                         </div>
                     </li>
-                   <li class="menu-item">
-                        <span class="item-name">Mirinda</span>
+                </ul>
+            </section>
+
+                <section class="menu-card">
+                    <div class="category-header">
+                        <h2 class="category-title">FRIES</h2>
+                        <span class="category-num">05</span>
+                    </div>
+                    <ul class="item-list">
+                        <li class="menu-item">
+                            <span class="item-name">Chicken Loaded Fries</span>
+                            <div class="item-actions">
+                                <span class="item-price">700,000L.L</span>
+                                <button class="add-btn" onclick="addToCart('Chicken Loaded Fries', 700000)">+</button>
+                            </div>
+                        </li>
+                        <li class="menu-item">
+                            <span class="item-name">Small Box Fries</span>
+                            <div class="item-actions">
+                                <span class="item-price">250,000L.L</span>
+                                <button class="add-btn" onclick="addToCart('Small Box Fries', 250000)">+</button>
+                            </div>
+                        </li>
+                        <li class="menu-item">
+                            <span class="item-name">Large Plate Fries</span>
+                            <div class="item-actions">
+                                <span class="item-price">450,000L.L</span>
+                                <button class="add-btn" onclick="addToCart('Large Plate Fries', 450000)">+</button>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+
+            <section class="menu-card">
+                <div class="category-header">
+                    <h2 class="category-title">DRINKS</h2>
+                    <span class="category-num">06</span>
+                </div>
+                <ul class="item-list">
+                    <li class="menu-item">
+                        <span class="item-name">Soft Drink (Can)</span>
                         <div class="item-actions">
                             <span class="item-price">100,000L.L</span>
-                            <button class="add-btn" onclick="addToCart('Mirinda', 100000)">+</button>
+                            <button class="add-btn" onclick="addToCart('Soft Drink (Can)', 100000)">+</button>
                         </div>
                     </li>
                     <li class="menu-item">
-                        <span class="item-name">Laban Ayran</span>
+                        <span class="item-name">Soft Drink (Plastic)</span>
                         <div class="item-actions">
-                            <span class="item-price">50,000L.L</span>
-                            <button class="add-btn" onclick="addToCart('Laban ayran', 50000)">+</button>
+                            <span class="item-price">70,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Soft Drink (Plastic)', 70000)">+</button>
                         </div>
                     </li>
+                    <li class="menu-item">
+                        <span class="item-name">Laban</span>
+                        <div class="item-actions">
+                            <span class="item-price">100,000L.L</span>
+                            <button class="add-btn" onclick="addToCart('Laban', 100000)">+</button>
+                        </div>
+                    </li>
+                </ul>
+            </section>
         </div>
 
         <!-- Sandet Yousef -->
         <section class="special-banner">
             <div class="special-info">
                 <span class="new-badge">NEW ITEM</span>
-                <h2 class="special-title">Sandet<br>Yousef</h2>
+                <h2 class="special-title">Sandet Yousef</h2>
             </div>
             <div class="special-items">
                 <div class="special-box">
@@ -334,6 +344,11 @@
                     <div class="special-box-name">Sojok Mad</div>
                     <div class="special-box-price">200,000L.L</div>
                     <button class="special-add-btn" onclick="addToCart('Sandet Yousef - Sojok Mad', 200000)">+ Add</button>
+                </div>
+                <div class="special-box">
+                    <div class="special-box-name">Crispy</div>
+                    <div class="special-box-price">200,000L.L</div>
+                    <button class="special-add-btn" onclick="addToCart('Sandet Yousef - Crispy', 200000)">+ Add</button>
                 </div>
             </div>
         </section>
