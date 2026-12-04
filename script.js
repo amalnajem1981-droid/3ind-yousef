@@ -88,7 +88,7 @@ function sendOrderToWhatsApp() {
     const address = document.getElementById('customer-address').value.trim();
     const notes = document.getElementById('order-notes').value.trim();
 
-    let message = `*طلب جديد - مطعم من عند يوسف* 🍔\n`;
+    let message = `*طلب جديد - مطعم عند يوسف* 🍔\n`;
     message += `--------------------------\n`;
 
     let total = 0;
